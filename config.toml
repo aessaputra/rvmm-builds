@@ -128,3 +128,13 @@ pkg-name = "com.google.android.apps.maps"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/maps/"
 archive-dlurl = "https://archive.org/download/km-apks/apks/com.google.android.apps.maps"
 
+[Discord]
+app-name = "Discord"
+patches-source = "Kevz-ozz/Bettercord-Patches"
+cli-source = "MorpheApp/morphe-cli"
+rv-brand = "Bettercord"
+build-mode = "apk"
+pkg-name = "com.discord"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/discord/discord-chat-for-gamers/"
+archive-dlurl = "https://archive.org/download/km-apks/apks/com.discord"
+
