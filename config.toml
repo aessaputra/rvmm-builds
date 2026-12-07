@@ -56,6 +56,16 @@ pkg-name = "com.storymatrix.drama"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/storymatrix/dramabox-stream-drama-shorts/"
 archive-dlurl = "https://archive.org/download/km-apks/apks/com.storymatrix.drama"
 
+[ReelShort]
+app-name = "ReelShort"
+patches-source = "mich111discord/MightyMichs-Patches"
+cli-source = "MorpheApp/morphe-cli"
+rv-brand = "MightyMich"
+build-mode = "apk"
+pkg-name = "com.newleaf.app.android.victor"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/newleaf-publishing/reelshort/"
+archive-dlurl = "https://archive.org/download/km-apks/apks/com.newleaf.app.android.victor"
+
 [PineDrama]
 app-name = "PineDrama"
 patches-source = "SysAdminDoc/HushPine"
