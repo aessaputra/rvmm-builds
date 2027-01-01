@@ -1,12 +1,17 @@
+DramaBox: 7.0.0  
 Duolingo: 6.109.5  
+ReelShort: 4.2.60  
 
 Install [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Patches: hxreborn/morphe-patches/patches-1.118.1.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.1)
+Patches: hxreborn/morphe-patches/patches-1.119.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.119.0)
+
+Patches: mich111discord/MightyMichs-Patches/patches-1.25.2.mpp  
+[Changelog](https://github.com/mich111discord/MightyMichs-Patches/releases/tag/v1.25.2)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.9.0-all.jar    
 
@@ -15,11 +20,10 @@ Patches: rushiranpise/morphe-patches/patches-1.25.0.mpp
 Patches: ihatenodejs/aidans-patches/patches-1.10.0.mpp  
 Patches: durgesh0505/chiggi_morphe_patches/patches-1.28.0.mpp  
 Patches: Kevz-ozz/Bettercord-Patches/patches-0.0.14.mpp  
-Patches: mich111discord/MightyMichs-Patches/patches-1.25.1.mpp  
 Patches: SysAdminDoc/Hushfacebook/patches-0.30.0.mpp  
 Patches: bearinmindcat/morphe-patches/patches-2.11.1.mpp  
 Patches: crimera/piko/patches-3.13.0.mpp  
 Patches: SysAdminDoc/HushPine/patches-0.7.0.mpp  
 Patches: SysAdminDoc/HushThreads/patches-0.0.20.mpp  
 Patches: SysAdminDoc/hushfeed/patches-0.91.0.mpp  
-Patches: amfakh/fakh-patches/patches-2.36.1.mpp        
+Patches: amfakh/fakh-patches/patches-2.36.1.mpp          
